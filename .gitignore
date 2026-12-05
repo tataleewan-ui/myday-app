@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+out/
+
+# Environment variables (keep secrets out of Git)
+.env
+.env.*
+!.env.example
+
+# Local runtime data & caches
+.data/
+*.tsbuildinfo
+next-env.d.ts
+
+# Local agent skill symlinks
+.agents/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+*.log

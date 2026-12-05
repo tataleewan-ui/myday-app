@@ -1,0 +1,16 @@
+{
+  "crons": [
+    {
+      "path": "/api/push/remind",
+      "schedule": "0 12 * * 5"
+    },
+    {
+      "path": "/api/push/remind",
+      "schedule": "0 3 * * 6"
+    },
+    {
+      "path": "/api/cron/rollover",
+      "schedule": "5 17 * * 0"
+    }
+  ]
+}
